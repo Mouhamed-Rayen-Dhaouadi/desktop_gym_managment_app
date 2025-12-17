@@ -1,1 +1,1 @@
-# Desktop Gym Management App
+# equipment part
